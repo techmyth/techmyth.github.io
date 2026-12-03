@@ -63,6 +63,7 @@ I live and work in [Puerto Rico](https://www.discoverpuertorico.com/) 🇵🇷�
 * Golang
 * C
 * Rust
+* C#
 
 ### Volunteer experience
 

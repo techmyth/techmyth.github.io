@@ -61,6 +61,7 @@ Vivo y trabajo en [Puerto Rico](https://www.discoverpuertorico.com/es) 🇵🇷�
 * Golang
 * C
 * Rust
+* C#
 
 ### Experiencia como voluntario
 
