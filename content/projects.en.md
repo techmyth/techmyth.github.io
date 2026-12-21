@@ -3,33 +3,44 @@ title: "Projects"
 draft: false
 ---
 
-A few of my “popular” contributions. The unpopular ones can be found on my [github](https://github.com/rebelinux).
+These are some of the open-source projects I co-develop, maintain, or use to automate infrastructure operations. You can find the complete list of my contributions on my [GitHub profile](https://github.com/rebelinux).
+
+## AsBuiltReport
+
+[AsBuiltReport](https://www.asbuiltreport.com/) is an ecosystem of PowerShell modules for generating consistent and repeatable technical documentation for enterprise infrastructure. Its reports help teams understand configurations, support audits, and preserve operational knowledge.
 
 {{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
-**[AsBuiltReport.Diagram](https://github.com/AsBuiltReport/AsBuiltReport.Diagram)** is a PowerShell\C# module which provides the core framework for generating diagrams.
+**[AsBuiltReport.Diagram](https://github.com/AsBuiltReport/AsBuiltReport.Diagram)** provides the PowerShell and C# framework for generating infrastructure diagrams.
 
 {{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
-**[AsBuiltReport.Chart](https://github.com/AsBuiltReport/AsBuiltReport.Chart)** is a PowerShell\C# module which provides the core framework for generating charts.
+**[AsBuiltReport.Chart](https://github.com/AsBuiltReport/AsBuiltReport.Chart)** provides PowerShell and C# components for generating charts and visualizations in reports.
+
+{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
+**[AsBuiltReport.Microsoft.DHCP](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.DHCP)** generates reports about Microsoft DHCP infrastructure configuration.
+
+{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
+**[AsBuiltReport.Veeam.VB365](https://github.com/AsBuiltReport/AsBuiltReport.Veeam.VB365)** generates reports about Veeam Backup for Microsoft 365 and works with [AsBuiltReport.Core](https://github.com/AsBuiltReport/AsBuiltReport.Core).
+
+{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
+**[AsBuiltReport.Veeam.VBR](https://github.com/AsBuiltReport/AsBuiltReport.Veeam.VBR)** generates reports about Veeam Backup & Replication and works with [AsBuiltReport.Core](https://github.com/AsBuiltReport/AsBuiltReport.Core).
+
+{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
+**[AsBuiltReport.Microsoft.AD](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.AD)** generates reports about Microsoft Active Directory configuration.
+
+{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
+**[AsBuiltReport.NetApp.ONTAP](https://github.com/AsBuiltReport/AsBuiltReport.NetApp.ONTAP)** generates reports about NetApp ONTAP storage configuration.
+
+{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
+**[AsBuiltReport.Microsoft.Windows](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.Windows)** generates reports about Microsoft Windows server configuration.
+
+## Image automation
 
 {{< inTextImg url="/img/packer.webp" height=30 >}}
-**[Packer Ubuntu vSphere Horizon](https://github.com/rebelinux/packer-ubuntu-vsphere-horizon-iso)** is a repo to builds automatically Ubuntu VM templates (Ubuntu 22.04) for VMware vSphere and Horizon environment using Hashicorp's Packer.
+**[Packer Ubuntu vSphere Horizon](https://github.com/rebelinux/packer-ubuntu-vsphere-horizon-iso)** automates the creation of Ubuntu 22.04 templates for VMware vSphere and Horizon environments using HashiCorp Packer.
 
-{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
-**[AsBuiltReport.Microsoft.DHCP](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.DHCP)** is a PowerShell module used to generate an as built report on the configuration of Microsoft DHCP Infrastructure.
+{{< inTextImg url="/img/packer.webp" height=30 >}}
+**[Packer RHEL vSphere Horizon](https://github.com/rebelinux/packer-rhel-vsphere-horizon-iso)** automates the creation of RHEL 9.1 templates for VMware vSphere and Horizon environments using HashiCorp Packer.
 
-{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
-**[AsBuiltReport.Veeam.VB365](https://github.com/AsBuiltReport/AsBuiltReport.Veeam.VB365)** is a PowerShell module used to generate an as built report on the configuration of Veeam Backup for Microsoft 365 Infrastructure. Veeam VB365 As Built Report works in conjunction with [AsBuiltReport.Core](https://github.com/AsBuiltReport/AsBuiltReport.Core).
+## More projects
 
-{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
-**[AsBuiltReport.Veeam.VBR](https://github.com/AsBuiltReport/AsBuiltReport.Veeam.VBR)** is a PowerShell module used to generate an as built report on the configuration of VEEAM Backup & Replication Infrastructure. Veeam VBR As Built Report works in conjunction with [AsBuiltReport.Core](https://github.com/AsBuiltReport/AsBuiltReport.Core).
-
-{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
-**[AsBuiltReport.Microsoft.AD](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.AD)** is a PowerShell module used to generate an as built report on the configuration of Microsoft Active Directory Infrastructure.
-
-{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
-**[AsBuiltReport.NetApp.ONTAP](https://github.com/AsBuiltReport/AsBuiltReport.NetApp.ONTAP)** is a PowerShell module used to generate an as built report on the configuration of NetApp Ontap Storage. NetApp ONTAP
-
-Other projects that I co-develop or help to maintain:
-
-{{< inTextImg url="/img/AsBuiltReport.webp" height=30 >}}
-**[AsBuiltReport.Microsoft.Windows](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.Windows)** is a PowerShell module used to generate an as built report on the configuration of Microsoft Windows Servers.
+I also co-develop and help maintain other infrastructure automation, documentation, and administration projects. Visit my [GitHub profile](https://github.com/rebelinux) for the latest work.
