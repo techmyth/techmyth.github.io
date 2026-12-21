@@ -9,7 +9,7 @@ tags:
   - "Powershell"
 ---
 
-I recently posted about a how to install and configure `Minio` S3 on a Linux server Link Here: [Minio in Centos 8](/content/posts/minio-centos-8.en.md). Well in this video I show you how to configure `Minio` as a Scale-Out Backup Repository with VEEAM Backup & Replication v11. Really awesome VEEAM feature!
+I recently posted a guide about how to install and configure `Minio` S3 on a Linux server: [Minio on CentOS 8](/en/posts/minio-centos-8/). In this video I show you how to configure `Minio` as a Scale-Out Backup Repository with Veeam Backup & Replication v11. It is a really useful Veeam feature!
 
 {{< youtube IiFsutrb8x4 >}}
 
