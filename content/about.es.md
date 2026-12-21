@@ -59,7 +59,7 @@ Vivo y trabajo en [Puerto Rico](https://www.discoverpuertorico.com/es) 🇵🇷�
 * Bash
 * PowerShell
 * Golang
-* C
+* C\C++
 * Rust
 * C#
 
