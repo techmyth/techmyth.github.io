@@ -61,7 +61,7 @@ I live and work in [Puerto Rico](https://www.discoverpuertorico.com/) 🇵🇷�
 * Bash
 * PowerShell
 * Golang
-* C
+* C\C++
 * Rust
 * C#
 
