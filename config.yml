@@ -54,7 +54,7 @@ languages:
       weight: 2
       homeInfoParams:
         Title: "Infraestructura, automatización y código abierto 👋"
-        Content: "Bienvenido a TechMyth, el blog de Jonathan Colón. Aquí encontrarás notas técnicas, laboratorios y herramientas sobre Veeam, VMware, NetApp, PowerShell, seguridad y automatización. Documentar, compartir y automatizar: porque un mal día en la playa es mejor que cualquier buen día en el trabajo."
+        Content: "Bienvenido a TechMyth, el blog de Jonathan Colón. Aquí encontrarás notas técnicas, laboratorios y herramientas sobre Veeam, VMware, NetApp, PowerShell, seguridad y automatización. Documentar, compartir y automatizar: Mojo: Si al principio no tienes éxito; llámalo versión 1.0."
 
   en:
     label: English
@@ -93,7 +93,7 @@ languages:
       weight: 1
       homeInfoParams:
         Title: "Infrastructure, automation, and open source 👋"
-        Content: "Welcome to TechMyth, the blog of Jonathan Colón. Explore technical notes, lab projects, and tools covering Veeam, VMware, NetApp, PowerShell, security, and automation. Document, share, and automate—because a bad day at the beach is better than any good day at work."
+        Content: "Welcome to TechMyth, the blog of Jonathan Colón. Explore technical notes, lab projects, and tools covering Veeam, VMware, NetApp, PowerShell, security, and automation. Document, share, and automate — Mojo: If at first you don't succeed; call it version 1.0."
 
 params:
   env: production
